@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashwood Vale — a survival game</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #10140f; height: 100%;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  body {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    min-height: 100vh;
+  }
+  #wrap { position: relative; line-height: 0; }
+  canvas {
+    width: 1280px; height: 720px; max-width: 96vw; max-height: 86vh;
+    background: #1d2b1a; border: 3px solid #6b5a34; border-radius: 6px;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.8); cursor: crosshair;
+  }
+  #note {
+    color: #b9a86f; font-size: 13px; letter-spacing: 0.08em; margin-top: 10px; line-height: 1.5;
+    text-align: center;
+  }
+  #note b { color: #e8d9a0; }
+</style>
+</head>
+<body>
+  <div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+  <div id="note"><b>ASHWOOD VALE</b> &nbsp;·&nbsp; WASD move &nbsp;·&nbsp; Click / Space swing axe &nbsp;·&nbsp;
+    1 campfire &nbsp;·&nbsp; 2 torch &nbsp;·&nbsp; 3 log wall &nbsp;·&nbsp; Q eat berry &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M sound</div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
